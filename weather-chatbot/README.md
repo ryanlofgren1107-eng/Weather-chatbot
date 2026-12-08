@@ -52,9 +52,8 @@ pip install -r requirements.txt
 Copy `.env.example` to `.env` and enter your own credentials:
 
 ```env
-XAI_API_KEY=xai-jpZEpVt6Fq6r6Zu7W3cdPzwcnFujOxena3aXLY3aySBT2OHACWtSmYZKCJF5rsHTFFYYOlNBVcM3dN0B
-OPENWEATHER_API_KEY=7fdbe7acb3ed36d401902f930ae29cb9
-
+XAI_API_KEY=
+OPENWEATHER_API_KEY=
 Never share `.env`, paste keys into screenshots, or commit it to GitHub. The `.gitignore` file excludes `.env`.
 
 ### 5. Launch the app
