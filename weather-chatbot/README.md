@@ -43,7 +43,7 @@ python -m venv .venv
 
 ### 3. Install dependencies
 
-```bash
+```powershell
 pip install -r requirements.txt
 ```
 
@@ -59,7 +59,7 @@ Never share `.env`, paste keys into screenshots, or commit it to GitHub. The `.g
 
 ### 5. Launch the app
 
-```bash
+```powershell
 streamlit run app.py
 ```
 
